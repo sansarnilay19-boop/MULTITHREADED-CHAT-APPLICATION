@@ -28,4 +28,4 @@ The deliverable for this task is a fully functional Java chat application with o
 
 Overall, this task provides hands-on experience with core Java networking concepts and concurrent programming. It helps developers understand how real-time communication systems are built and how multiple users can interact simultaneously within the same application. By completing this project, learners improve their problem-solving abilities and gain valuable skills that are widely used in modern software development, especially in distributed systems and communication-based applications.
 
-##OUTPUT: 
+##OUTPUT: <img width="1600" height="900" alt="Image" src="https://github.com/user-attachments/assets/136f71e0-764b-454e-9f52-d36d725a5ff0" />
